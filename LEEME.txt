@@ -1,0 +1,23 @@
+24 DÍAS, 24 SORPRESAS — PERSONALIZACIÓN
+
+ARCHIVO PRINCIPAL
+- index.html: toda la página (diseño, carta y sorpresas).
+
+CÓMO EDITAR
+1. Abre index.html con Bloc de notas o Visual Studio Code.
+2. Busca `const LETTER =` para cambiar el texto inicial de la carta.
+3. Busca `const surprises = [` para editar los títulos y mensajes de las 24 sorpresas.
+4. Guarda el archivo y vuelve a abrirlo en el navegador para probarlo.
+
+IMPORTANTE SOBRE LA CARTA
+La carta es editable desde el código. El texto que se escriba en el cuadro de la página no se guarda automáticamente; para dejar tu carta definitiva, cambia LETTER en el archivo.
+
+FECHAS
+Las puertas se desbloquean según la fecha del dispositivo: del 1 al 24 de diciembre de 2026. La comprobación es local y no es un sistema de seguridad.
+
+PUBLICAR GRATIS CON GITHUB PAGES
+1. Crea una cuenta en GitHub.
+2. Crea un repositorio público nuevo.
+3. Sube index.html a la raíz del repositorio.
+4. En Settings > Pages, elige Deploy from a branch, selecciona la rama main y la carpeta /(root).
+5. Guarda y espera a que GitHub genere el enlace público.
